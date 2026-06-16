@@ -8,7 +8,7 @@
 HX711 scale;
 Preferences prefs;
 
-float pesoCalibracao = 190.0; // peso conhecido em gramas
+float pesoCalibracao = 446.0; // peso conhecido em gramas
 
 // =====================================================
 // CONFIGURACOES HX711
